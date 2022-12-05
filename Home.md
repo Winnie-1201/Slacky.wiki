@@ -1,1 +1,1 @@
-Welcome to the group-project-slack wiki!
+Welcome to the Slack wiki!
