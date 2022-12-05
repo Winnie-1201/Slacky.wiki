@@ -4,6 +4,12 @@
 * New users without an account can log in as demo user.
 * Users can log in or log out account anytime and will be redirected to the home page.
 
+# Live Chat
+* View all send and received messages from another user, group(s), channel(s)
+* Send and received messages
+* Update a message by sender
+* Delete a message by sender
+
 # Channels
 * View all public channels
 * Create new channels
