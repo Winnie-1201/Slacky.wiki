@@ -148,27 +148,27 @@
 ### Create Messages 
 
 * As a logged in user, I want to be able to post new messages in a channel/group.
-      * I can write and post new messages with multiple users.
+     * I can write and post new messages with multiple users.
         * So that I can share my thoughts and memes with my friends in the same channel/group.
 
 ### Viewing Messages
 
 * As a logged in _or_ logged out user, I could view all my messages in the channel/group I am in.
-     * I can view all the messages posted in my channel/group.
+    * I can view all the messages posted in my channel/group.
        * So that I can read and interact with the thoughts and memes of my friends in the same channel/group.
 
 * As a logged in _or_ logged out user, I want to be able to view a specific message and its associated comments and likes.
-      * I can view the details of the message, as well as the associated comments and likes.
+     * I can view the details of the message, as well as the associated comments and likes.
         * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the comments.
 
 ### Updating Messages
 
 * As a logged in user, I could edit the messages I created in a channel/group.
-      * I can click "Edit" to make changes to the messages I have posted.
+     * I can click "Edit" to make changes to the messages I have posted.
        * So that I can fix any errors I make in my messages.
 
 ### Deleting Messages
 
 * As a logged in user, I could delete my messages by clicking a Delete button.
-      * I can click "Delete" to delete a message I have posted in a channel/group.
+     * I can click "Delete" to delete a message I have posted in a channel/group.
        * So that when I realize I shouldn't have publicly said something, I can easily remove it.
