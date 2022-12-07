@@ -1,36 +1,162 @@
-# API-Routes
-
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-## Live Chat - Winnie
+# Group Messages
+## Get group Messages 
+Return all messages from a group
+* Request:
+  * Method: GET
+  * URL: /api/messages/groups/:groupId
+  * Body: none
 
-* A logged in user may delete one of their own FauxComments, removing it from the list of visible FauxComments without causing a refresh/redirect.
+## Create a Message from a Group 
+* Request:
+  * Method: POST
+  * URL: /api/messages/groups/:groupId
+  * Body: 
+    '''
+    {
+	groupId: 1,
+	userId: 1,
+	context: “Hello World!”
+    }
+    '''
 
-  * `DELETE /api/fauxcomments/:id`
+## Edit a Message from a Group
+* Request:
+* Method: PUT
+* URL: /api/messages/groups/:id
+* Body: {
+	context: “Bye World!”
+}
 
-## Channel - Yizhou
+## Delete a Message from a Group
+* Request:
+* Method: DELETE
+* URL: /api/messages/groups/:id
+* Body: None
 
-* A logged in user can FauxLike or FauxUnlike a FauxTweet or FauxComment with visible confirmation without causing a refresh/redirect.
-  
-  * `POST /api/fauxtweets/:id/likes`
-  * `POST /api/fauxcomments/:id/likes`
-  * `DELETE /api/fauxtweets/:id/likes`
-  * `DELETE /api/fauxcomments/:id/likes`
+# Channel Messages
+## Get channel messages
+Return all messages from a channel
+* Request
+* Method: GET 
+* URL: /api/messages/channels/:channelId
+* Body: None
 
-## Direct Message - Xuelan
+## Create a message from a channel
+Return a message from a channel
+Request
+* Method: POST
+* URL: /api/messages/channels
+* Body: {
+		userId: 1
+channelId: 1,
+content: “blablabla”
+}
 
-* A logged in user can FauxLike or FauxUnlike a FauxTweet or FauxComment with visible confirmation without causing a refresh/redirect.
-  
-  * `POST /api/fauxtweets/:id/likes`
-  * `POST /api/fauxcomments/:id/likes`
-  * `DELETE /api/fauxtweets/:id/likes`
-  * `DELETE /api/fauxcomments/:id/likes`
+## Edit a message from a channel
+Return the updated massage from a channel
+* Request:
+* Method: PUT
+* URL:  /api/messages/channels/:id 
+* Body: {
+		userId: 1
+channelId: 1,
+content: “blablabla”
+}
+## Delete a message from a channel
+Return deleted message from a channel
+* Request
+* Method: DELETE
+* URL: /api/messages/channels/:id
+* Body:  {
+		userId: 1
+channelId: 1
+}
 
-## Group Message - Nan
+# Channels
 
-* A logged in user can FauxLike or FauxUnlike a FauxTweet or FauxComment with visible confirmation without causing a refresh/redirect.
-  
-  * `POST /api/fauxtweets/:id/likes`
-  * `POST /api/fauxcomments/:id/likes`
-  * `DELETE /api/fauxtweets/:id/likes`
-  * `DELETE /api/fauxcomments/:id/likes`
+## Get all channels
+Return all channels by default or with search query
+* Request:
+Method: GET
+URL: /api/channels?q=searchQuery
+Body: none
+
+## Get one channel
+Return one channel info by id
+* Request:
+Method: GET
+URL: /api/channels/:id
+Body: none
+
+## Create one channel
+Creates and returns a new channel
+* Request:
+Method: POST
+URL: /api/channels
+Body: {
+  "name": "New Channel",
+  "description": "New Channel Description",
+  "is_public": True,
+  “organizerId”: 1
+}
+
+## Edit one channel
+Updates and returns an existing channel
+Require proper authorization: channel must belong to the current user
+* Request:
+Method: PUT
+URL: /api/channels/:id
+Body: {
+  "name": "Edited Channel",
+  "description": "Edited Channel Description",
+  "is_public": False,
+  “organizerId”: 2
+}
+
+## Delete one channel
+Deletes an existing channel
+Require proper authorization: channel must belong to the current user
+* Request:
+Method: DELETE
+URL: /api/channels/:id
+Body: None
+
+# Group
+
+## Get all groups by default or with search query
+* Request:
+Method: GET
+URL: /api/groups?q=searchQuery
+Body: none
+
+## Get one group
+Return one group info by id
+* Request:
+Method: GET
+URL: /api/groups/:id
+Body: none
+
+
+## Create one group
+Creates and returns a new group
+* Request:
+Method: POST
+URL: /api/groups
+Body: {
+  ‘userIds’:[1,2,3,4,5],
+  ‘topics’:‘aaabbb’
+}
+
+
+
+## Edit one group
+Updates topics and add members to an existing group
+* Request:
+Method: PUT
+URL: /api/groups/:id
+Body: {
+‘userIds’:[1,2,3,4,5,6,7],
+‘topics’: “blablabla”
+  }
