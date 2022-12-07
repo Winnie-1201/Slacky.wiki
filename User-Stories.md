@@ -38,137 +38,132 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## Live Chat - Winnie
 
-### Create FauxTweets
+## Groups
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+### Get Groups
 
-### Viewing FauxTweets
+* As a logged in user, I can see the list of the groups which I am in in the left sidebar 
+* When I click the groups under ‘Direct messages’ sidebar, I can see all the members’ icons   and name in the chat area and also the chat history. 
+* When I click the group title, I can see the group members and its topic 
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+### Create Groups
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in user, I can click the “+” sign to create a new group by typing the member’s name in the search bar  
+  * I can search and find other users to add them to a new group,  
+  *  I can add a topic to the group 
+  *  For bonus: can invite friend to join via email 
+* When I click the “+” sign to create a new group, I can see all of the DMs I involved in with members’ name, most recent message and dates under the searching bar 
+  * For bonus: autofill 
 
-### Updating FauxTweets
+### Update Groups
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user and a group member, I can edit the topic of the group 
+  *  I can add new users and make changes to the topic of the group
+  *  I can expand the group and change the topics.  
+  *  I can change the group DM to a private channel
 
-### Deleting FauxTweets
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+## Channels
 
-## Channel - Yizhou
+### View Channels
 
-### Create FauxTweets
+* As a logged in user, I want to be able to view my channel names. 
+When I'm on the home page: 
+  * I can view my channel names. So that I can easily access each channel.
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to view all public channels and private channels I am a member of. 
+* When I'm on the /channels page:  
+  * I can view all public channels and my private channels are shown. 
+  * (bonus) I can search all public channels and my private channels by their names or descriptions. 
+  * (bonus) I can filter channels by channel type (private/public).  
+  * (bonus) I can hide my own channels 
 
-### Viewing FauxTweets
+* As a logged in user, I want to be able to view a specific channel and its associated messages and members. 
+* When I'm on the /channels/:id page: 
+  * I can see a channel info summary including channel name and number of current members. 
+  * I can view the all messages of the channel grouped by dates 
+  * So that I can read and interact with the thoughts and memes of the channel members, and add my own thoughts and memes in the channel. 
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+### Create Channels 
 
-### Updating FauxTweets
+* As a logged in user, I want to be able to create a new Channel. 
+* When I'm on the home page: 
+  * I can click the ‘Create a new channel’ button that takes me to the ‘Create a channel’ page where I can enter a name, description for a channel and set the channel private/public. 
+  * I can click ‘Create’ to create the channel and will be taken to a page to add people or skip this step. 
+  * I will eventually be taken to the newly created channel page. 
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+### Update Channels
 
-### Deleting FauxTweets
+* As a logged in user and organizer of a channel, I want to be able to edit my channel by clicking the channel name on the home page or the /channels/:id page.  
+* When I'm on the home page or /channels/:id :  
+  * I can click the channel name and be taken to a page to make permanent changes, including name, topic, description, members (add, remove, leave channel). 
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-## Direct Message - Xuelan
+### Delete Channels
 
-### Create FauxTweets
+* As a logged in user and organizer of a channel, I want to be able to delete my channel by clicking the channel name on the home page or the /channels/:id page.  
+* When I'm on the home page or /channels/:id :  
+  * I can click the channel name and be taken to a page with a button to delete the channel. 
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
 
-### Viewing FauxTweets
+## Direct Messages
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+### Get Group Messages
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged-in user, I want to see a list of all my group messages to another user so that I can resume our previous chats. 
+  * A list of messages I send ordered by Datetime. 
+  * Each message block display user’s avatar, user name, create time, and message content 
 
-### Updating FauxTweets
+### Create a Group Message
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged-in user, I want to send direct messages to my contacts so that I can communicate with them. 
+  * A form with large input field appear at the bottom of the page for user to input message content 
+  * The input field has a placeholder in format “Message “ + user name(s)  
+  * A button with paper airplane icon allowing the user to send this message 
+  * The submit button color will be changed to green when the input field is filled 
+  * If a new message is sent, it will display on the same page.   
 
-### Deleting FauxTweets
+### Edit A Group Message 
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged-in user, I want to edit a direct message so that I can fix any typos. 
+  * A menu button will appear when hover the message you send 
+  * Then user can select “Edit message” from the dropdown 
+  * A form with large input field with the original message appears allowing the user to change the content 
+  * A green save button allows user to submit the changes  
+  * The user can also choose to click a cancel button to exit the form without making any changes 
 
-## Group Message - Nan
 
-### Create Messages 
+### Delete a Group Message
 
-* As a logged in user, I want to be able to post new messages in a channel/group.
-     * I can write and post new messages with multiple users.
-        * So that I can share my thoughts and memes with my friends in the same channel/group.
+* As a logged-in user, I want to delete a direct message so that I can remove any inappropriate message I send. 
+  * A menu button will appear when hover the message you send 
+  * Then user can select “Delete message” from the dropdown 
+  * A model pops up with the title “Delete message” and a warning “Are you sure you want to delete this message? This cannot be undone.” 
+  * The message block will appear on the model 
+  * If the user click the delete button, the message is removed from the list 
+  * The user can also choose to click a cancel button or “X” button to exit the form without deleting  
 
-### Viewing Messages
 
-* As a logged in _or_ logged out user, I could view all my messages in the channel/group I am in.
-    * I can view all the messages posted in my channel/group.
-       * So that I can read and interact with the thoughts and memes of my friends in the same channel/group.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific message and its associated comments and likes.
-     * I can view the details of the message, as well as the associated comments and likes.
-        * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the comments.
 
-### Updating Messages
 
-* As a logged in user, I could edit the messages I created in a channel/group.
-     * I can click "Edit" to make changes to the messages I have posted.
-       * So that I can fix any errors I make in my messages.
 
-### Deleting Messages
 
-* As a logged in user, I could delete my messages by clicking a Delete button.
-     * I can click "Delete" to delete a message I have posted in a channel/group.
-       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
