@@ -4,7 +4,7 @@
 * New users without an account can log in as demo user.
 * Users can log in or log out account anytime and will be redirected to the home page.
 
-# Group Messages
+# Direct Messages - Live Chat
 * View all sent and received messages from another user or group
 * Send messages
 * Update a sent message by sender
@@ -22,9 +22,7 @@
 * Update a channel by organizer
 * Delete a channel by organizer
 
-# Groups 
-* View all public groups
-* Create new groups
-* Update a group by members
+# Search Message 
+* Search from all messages by keywords
 
 
