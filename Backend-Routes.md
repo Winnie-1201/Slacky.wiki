@@ -124,5 +124,7 @@ Create and return a new direct message
 Return all messages responding to the keyword(s)
 * Request:
   * Method: GET
-  * URL: `/api/messages/search`
+  * URL: `/api/messages/`
+  * Query Parameters:
+    * content: <keywords>
   * Body: None
