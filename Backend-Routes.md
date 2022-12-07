@@ -126,5 +126,5 @@ Return all messages responding to the keyword(s)
   * Method: GET
   * URL: `/api/messages/`
   * Query Parameters:
-    * content: <keywords>
+    * content: keywords
   * Body: None
