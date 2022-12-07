@@ -37,34 +37,7 @@
       * So that I can easily log out to keep my information secure.
 
 
-## Groups
-
-### Get Groups
-
-* As a logged in user
-  * [ ] I can see the list of the groups which I am in in the left sidebar 
-  * [ ] When I click the groups under ‘Direct messages’ sidebar, I can see all the members’ icons   and name in the chat area and also the chat history. 
-  * [ ] When I click the group title, I can see the group members and its topic 
-
-### Create Groups
-
-* As a logged in user, 
-  * [ ] I can click the “+” sign to create a new group by typing the member’s name in the search bar  
-  * [ ] I can search and find other users to add them to a new group,  
-  * [ ] I can add a topic to the group 
-  * [ ] For bonus: can invite friend to join via email 
-  * [ ] When I click the “+” sign to create a new group, I can see all of the DMs I involved in with members’ name, most recent message and dates under the searching bar 
-  * [ ] For bonus: autofill 
-
-### Update Groups
-
-* As a logged in user and a group member, I can edit the topic of the group 
-  * [ ] I can add new users and make changes to the topic of the group
-  * [ ] I can expand the group and change the topics.  
-  * [ ] I can change the group DM to a private channel
-
-
-## Channels
+## Channels (Full CRUD)
 
 ### View Channels
 
@@ -108,36 +81,35 @@
   * [ ] I can click the channel name and be taken to a page with a button to delete the channel. 
 
 
-## Direct Messages
+## Channel Messages (Full CRUD)
 
-### Get Group Messages
+### Get Channel Messages
 
-* As a logged-in user, I want to see a list of all my group messages to another user so that I can resume our previous chats. 
-  * [ ] A list of messages I send ordered by Datetime. 
-  * [ ] Each message block display user’s avatar, user name, create time, and message content 
+* As a logged-in user, I want to see a list of all my messages in a channel so that I can resume our previous chats. 
+  * [ ] A list of messages ordered by Datetime. 
+  * [ ] Each message block display user’s avatar, user name, create time, and message content.
 
-### Create a Group Message
+### Create a Channel Message
 
-* As a logged-in user, I want to send direct messages to my contacts so that I can communicate with them. 
+* As a logged-in user, I want to send messages to a channel so that I can communicate with members of the channel. 
   * [ ] A form with large input field appear at the bottom of the page for user to input message content 
   * [ ] The input field has a placeholder in format “Message “ + user name(s)  
   * [ ] A button with paper airplane icon allowing the user to send this message 
   * [ ] The submit button color will be changed to green when the input field is filled 
   * [ ] If a new message is sent, it will display on the same page.   
 
-### Edit A Group Message 
+### Edit A Channel Message 
 
-* As a logged-in user, I want to edit a direct message so that I can fix any typos. 
+* As a logged-in user, I want to edit a message so that I can fix any typos. 
   * [ ] A menu button will appear when hover the message you send 
   * [ ] Then user can select “Edit message” from the dropdown 
   * [ ] A form with large input field with the original message appears allowing the user to change the content 
   * [ ] A green save button allows user to submit the changes  
   * [ ] The user can also choose to click a cancel button to exit the form without making any changes 
 
+### Delete a Channel Message
 
-### Delete a Group Message
-
-* As a logged-in user, I want to delete a direct message so that I can remove any inappropriate message I send. 
+* As a logged-in user, I want to delete a message so that I can remove any inappropriate message I send. 
   * [ ] A menu button will appear when hover the message you send 
   * [ ] Then user can select “Delete message” from the dropdown 
   * [ ] A model pops up with the title “Delete message” and a warning “Are you sure you want to delete this message? This cannot be undone.” 
@@ -146,24 +118,26 @@
   * [ ] The user can also choose to click a cancel button or “X” button to exit the form without deleting  
 
 
+## Direct Messages - Live Chat
+
+### Get Direct Messages
+
+* As a logged-in user, I want to see a list of all messages between me and a specific user so that I can resume our previous chats. 
+  * [ ] A list of messages I send to the specific user and received from the specific user ordered by Datetime. 
+  * [ ] Each message block display user’s avatar, user name, create time, and message content 
+
+### Create a Direct Message
+
+* As a logged-in user, I want to send direct messages to my contact so that I can communicate with them. 
+  * [ ] A form with large input field appear at the bottom of the page for user to input message content 
+  * [ ] The input field has a placeholder in format “Message “ + user name(s)  
+  * [ ] A button with paper airplane icon allowing the user to send this message 
+  * [ ] The submit button color will be changed to green when the input field is filled 
+  * [ ] If a new message is sent, it will display on the same page.   
 
 
+## Search Messages
 
+### Get Search Messages
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* As a logged-in user, I want to search all my messages by keywords.
