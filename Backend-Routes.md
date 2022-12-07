@@ -10,7 +10,8 @@ Return all messages from a group
   * URL: `/api/messages/groups/:groupId`
   * Body: None
 
-## Create a message from a group 
+## Create a message from a group
+Create and return a new group message
 * Request:
   * Method: POST
   * URL: `/api/messages/groups/:groupId`
@@ -24,6 +25,7 @@ Return all messages from a group
     ```
 
 ## Edit a message from a group
+Edit and return the group message
 * Request:
     * Method: PUT
     * URL: `/api/messages/groups/:id`
@@ -35,6 +37,7 @@ Return all messages from a group
         ```
 
 ## Delete a message from a group
+Delete a group message
 * Request:
     * Method: DELETE
     * URL: `/api/messages/groups/:id`
