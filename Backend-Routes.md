@@ -1,5 +1,5 @@
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
-*** All Endpoints Require User Authentication ***
+* All Endpoints Require User Authentication *
 
 # Group Messages
 ## Get group messages 
