@@ -128,3 +128,25 @@ Return all messages responding to the keyword(s)
   * Query Parameters:
     * content: keywords
   * Body: None
+
+# Users
+## Get one user
+Return one user
+* Request:
+  * Method: GET
+  * URL: `/api/users/:id`
+  * Body: None
+
+## Update a user
+Return the updated user
+* Request:
+    * Method: PUT
+    * URL: `/api/users/:id` 
+    * Body:
+        ```
+        {
+            username: “blablabla”,
+            is_active: True,
+            status: "new status",
+        }
+        ```
