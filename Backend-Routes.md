@@ -129,14 +129,6 @@ Return all messages responding to the keyword(s)
     * content: keywords
   * Body: None
 
-# Users
-## Get one user
-Return one user
-* Request:
-  * Method: GET
-  * URL: `/api/users/:id`
-  * Body: None
-
 ## Update a user
 Return the updated user
 * Request:
