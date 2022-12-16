@@ -4,10 +4,10 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Channels (Full CRUD)
 ## Get all channels
-Return all channels by default or with search query
+Return all channels by default
 * Request:
     * Method: GET
-    * URL: `/api/channels?q=searchQuery`
+    * URL: `/api/channels
     * Body: None
 
 ## Get one channel
@@ -26,14 +26,15 @@ Creates and returns a new channel
         ```
         {
             "name": "New Channel",
-            "description": "New Channel Description",
+            "description": "New Channel Description", (optional)
+            "topic": "New Channel Topic", (optional)
             "is_public": True,
         }
         ```
 
 ## Edit one channel
 Updates and returns an existing channel
-Require proper authorization: channel must belong to the current user
+Require proper authorization: Current user must be a member
 * Request:
     * Method: PUT
     * URL: `/api/channels/:id`
@@ -41,14 +42,15 @@ Require proper authorization: channel must belong to the current user
         ```
         {
             "name": "Edited Channel",
-            "description": "Edited Channel Description",
+            "description": "Edit Channel Description", (optional)
+            "topic": "Edit Channel Topic", (optional)
             "is_public": False
         }
         ```
 
 ## Delete one channel
 Deletes an existing channel
-Require proper authorization: channel must belong to the current user
+Require proper authorization: current user must be the organizer of the channel.
 * Request:
     * Method: DELETE
     * URL: `/api/channels/:id`
